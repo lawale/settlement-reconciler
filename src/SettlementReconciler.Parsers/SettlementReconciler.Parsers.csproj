@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>SettlementReconciler.Parsers</PackageId>
+    <Description>Settlement file parsers for CSV, fixed-width, and other formats</Description>
+    <PackageTags>reconciliation;settlement;parsing;csv;fintech</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SettlementReconciler.Core\SettlementReconciler.Core.csproj" />
+  </ItemGroup>
+
+</Project>

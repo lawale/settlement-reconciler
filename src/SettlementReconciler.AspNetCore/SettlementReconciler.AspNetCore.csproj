@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>SettlementReconciler.AspNetCore</PackageId>
+    <Description>ASP.NET Core DI extensions and health check for SettlementReconciler</Description>
+    <PackageTags>reconciliation;aspnetcore;fintech</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SettlementReconciler.Core\SettlementReconciler.Core.csproj" />
+    <ProjectReference Include="..\SettlementReconciler.Parsers\SettlementReconciler.Parsers.csproj" />
+    <ProjectReference Include="..\SettlementReconciler.Reporting\SettlementReconciler.Reporting.csproj" />
+  </ItemGroup>
+
+</Project>

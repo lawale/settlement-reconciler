@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>SettlementReconciler.Reporting</PackageId>
+    <Description>Report generation and CSV export for reconciliation results</Description>
+    <PackageTags>reconciliation;reporting;csv;fintech</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SettlementReconciler.Core\SettlementReconciler.Core.csproj" />
+  </ItemGroup>
+
+</Project>

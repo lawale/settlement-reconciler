@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>SettlementReconciler</PackageId>
+    <Description>Matching engine, discrepancy classification, and reconciliation runner for payment transaction reconciliation</Description>
+    <PackageTags>reconciliation;settlement;payments;matching;fintech</PackageTags>
+  </PropertyGroup>
+
+</Project>
