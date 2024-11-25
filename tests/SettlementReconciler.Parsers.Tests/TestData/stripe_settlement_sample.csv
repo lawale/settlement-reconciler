@@ -1,0 +1,6 @@
+id,amount,currency,status,created,fee,customer
+ch_3Qx7kL2eZvKYlo2C,250000,usd,succeeded,2026-01-15T10:30:00Z,7525,cus_NoBbgjPQ1rVz9a
+ch_3Qx7kL2eZvKYlo2D,99900,usd,succeeded,2026-01-15T11:45:00Z,3197,cus_MkAb2rTx8wYz5b
+ch_3Qx7kL2eZvKYlo2E,50000,usd,succeeded,2026-01-15T14:20:00Z,1750,cus_LjZa1qSw7vXy4c
+ch_3Qx7kL2eZvKYlo2F,175000,usd,failed,2026-01-15T16:05:00Z,0,cus_KiYz0pRv6uWx3d
+ch_3Qx7kL2eZvKYlo2G,325000,usd,refunded,2026-01-15T09:15:00Z,9425,cus_JhXy9oQu5tVw2e
