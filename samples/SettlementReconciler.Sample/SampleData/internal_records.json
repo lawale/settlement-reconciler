@@ -1,0 +1,90 @@
+[
+  {
+    "transactionId": "PAY-20260115-001",
+    "providerReference": "TXN_PS_20260115_001",
+    "amount": 15000.00,
+    "currencyCode": "NGN",
+    "status": "Settled",
+    "transactionDate": "2026-01-15T09:30:00Z",
+    "customerReference": "ORD-1001",
+    "fee": 225.00,
+    "sourceProvider": "Paystack"
+  },
+  {
+    "transactionId": "PAY-20260115-002",
+    "providerReference": "TXN_PS_20260115_002",
+    "amount": 7500.50,
+    "currencyCode": "NGN",
+    "status": "Settled",
+    "transactionDate": "2026-01-15T10:15:00Z",
+    "customerReference": "ORD-1002",
+    "fee": 112.50,
+    "sourceProvider": "Paystack"
+  },
+  {
+    "transactionId": "PAY-20260115-003",
+    "providerReference": "TXN_PS_20260115_003",
+    "amount": 32000.00,
+    "currencyCode": "NGN",
+    "status": "Settled",
+    "transactionDate": "2026-01-15T11:00:00Z",
+    "customerReference": "ORD-1003",
+    "fee": 480.00,
+    "sourceProvider": "Paystack"
+  },
+  {
+    "transactionId": "PAY-20260115-004",
+    "providerReference": "TXN_PS_20260115_004",
+    "amount": 5000.00,
+    "currencyCode": "NGN",
+    "status": "Failed",
+    "transactionDate": "2026-01-15T12:30:00Z",
+    "customerReference": "ORD-1004",
+    "fee": 0.00,
+    "sourceProvider": "Paystack"
+  },
+  {
+    "transactionId": "PAY-20260115-005",
+    "providerReference": "TXN_PS_20260115_005",
+    "amount": 12500.00,
+    "currencyCode": "NGN",
+    "status": "Refunded",
+    "transactionDate": "2026-01-15T14:00:00Z",
+    "customerReference": "ORD-1005",
+    "fee": 187.50,
+    "sourceProvider": "Paystack"
+  },
+  {
+    "transactionId": "PAY-20260115-006",
+    "providerReference": "TXN_PS_20260115_006",
+    "amount": 45000.00,
+    "currencyCode": "NGN",
+    "status": "Settled",
+    "transactionDate": "2026-01-15T15:30:00Z",
+    "customerReference": "ORD-1006",
+    "fee": 675.00,
+    "sourceProvider": "Paystack"
+  },
+  {
+    "transactionId": "PAY-20260115-007",
+    "providerReference": "TXN_PS_20260115_007",
+    "amount": 8200.00,
+    "currencyCode": "NGN",
+    "status": "Settled",
+    "transactionDate": "2026-01-15T16:45:00Z",
+    "customerReference": "ORD-1007",
+    "fee": 123.00,
+    "sourceProvider": "Paystack"
+  },
+  {
+    "transactionId": "PAY-20260115-008",
+    "providerReference": null,
+    "amount": 20000.00,
+    "currencyCode": "NGN",
+    "status": "Settled",
+    "transactionDate": "2026-01-15T17:00:00Z",
+    "customerReference": "ORD-1008",
+    "fee": 300.00,
+    "sourceProvider": "Paystack"
+  }
+]

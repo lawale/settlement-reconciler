@@ -1,0 +1,9 @@
+reference,amount,currency,status,paidAt,fees,customer_email
+TXN_PS_20260115_001,15000.00,NGN,success,2026-01-15,225.00,ada.okafor@example.com
+TXN_PS_20260115_002,7500.50,NGN,success,2026-01-15,112.50,chidi.nwankwo@example.com
+TXN_PS_20260115_003,31500.00,NGN,success,2026-01-15,472.50,fatima.bello@example.com
+TXN_PS_20260115_004,5000.00,NGN,success,2026-01-15,75.00,emeka.eze@example.com
+TXN_PS_20260115_005,12500.00,NGN,reversed,2026-01-15,187.50,ngozi.adeyemi@example.com
+TXN_PS_20260115_006,45000.00,NGN,success,2026-01-15,675.00,kemi.ogundimu@example.com
+TXN_PS_20260115_007,8200.00,NGN,success,2026-01-15,123.00,tunde.bakare@example.com
+TXN_PS_20260115_009,18750.00,NGN,success,2026-01-15,281.25,yemi.johnson@example.com
